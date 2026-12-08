@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-08T00:38:41+00:00",
+  "generatedAt": "2026-12-08T22:28:31+00:00",
   "priceDate": "2026-12-08",
   "masterDate": "2026-01-31",
-  "nextUpdate": "2026-12-09 20:00 JST",
+  "nextUpdate": "2026-12-10 20:00 JST",
   "source": "yfinance (Yahoo Finance) / 銘柄マスタ: JPX 東証上場銘柄一覧",
   "stats": {
     "universe": 3765,
-    "priced": 3080,
-    "withDividend": 2526,
-    "unreachable": 685,
-    "verified": 147
+    "priced": 2780,
+    "withDividend": 2285,
+    "unreachable": 985,
+    "verified": 146
   },
   "summary": {
-    "avgYield": 8.0,
-    "avgPrice": 1257,
+    "avgYield": 7.89,
+    "avgPrice": 1222,
     "count": 30,
     "topStock": {
       "code": "3719",
@@ -24,22 +24,22 @@
   "sectorBreakdown": [
     {
       "sector": "サービス業",
-      "count": 11
+      "count": 10
     },
     {
       "sector": "不動産業",
-      "count": 3
+      "count": 6
     },
     {
       "sector": "情報・通信業",
       "count": 2
     },
     {
-      "sector": "小売業",
+      "sector": "機械",
       "count": 2
     },
     {
-      "sector": "卸売業",
+      "sector": "証券、商品先物取引業",
       "count": 2
     }
   ],
@@ -59,7 +59,7 @@
       "exMonths": [
         12
       ],
-      "marketCap": 1743850240,
+      "marketCap": 1818056576,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "AI storm Co., Ltd. provides IT consulting services in Japan. The company offers implementation consulting services, including post-implementation business improvement, pre-implementation business analysis and business improvement, project management, support and consulting, responses to legal reforms, contracting for development of add-ons and modifications, overseas to domestic expansion, and operational support; and version upgrade services, such as new hardware design, procurement and installation of new hardware, pre-installation of software, current resource migration, host name change, upgrade installation, backup settings, operation verification, identifying repair targets and estimating repair work hours, program development, unit and integration testing, modification of existing systems, differential training, user acceptance testing, revision of business and operation manuals, data migration rehearsal, final data transfer, and post-operational follow up services. It also provides JDE Oracle Cloud Migration Omakase Pack, provides cloudification diagnosis to system configuration design, migration work, and oracle cloud contracts; and operation trouble resolution, avoidance, repair, investigation, application, and setting change support services, as well as guidance and support for parameter changes, suggestions introduction of other cases and support, and holding regular operation meetings. In addition, the company offers archive solutions; and implementation consulting, oracle cloud migration pack, version upgrade services, and archive solutions. Further, it provides NetSuite training, workflow construction, FB data creation operational support, and excel integration; CSOD implementation consulting; schedule synchronization implementation support; and LED VISION sales and rental, as well as provides installation and maintenance of LED VISION and creating content for LED VISION. The company was founded in 1960 and is headquartered in Chiyoda, Japan.",
@@ -81,7 +81,7 @@
         },
         {
           "title": "ＡＩストーム",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83dFlPdkVKYzdHSW9SeUJ2cUxXYVJBU2NIZDRMUEJLTmNhYXI2bnBZVk9TMHoxd1F4NUt1YjRQYmZfbkhyRmZCcEVRWldFYURoS2E3c2RVWVhUVE1JYnJZd0FPakdoUGxScXc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyLWgwNDhQcXpSSVJZZUVCSE1zdEZxZ3A3MTA0WEJJZ0xLN0c2djExTy1GS2l1c0tUNzdtNVpSV0dFSVM1MUZVbFNJN29vbVRtbDY1cjZ6SnZIc3VQaFhPeGFMcUdHNGswc2c?oc=5",
           "source": "日本経済新聞",
           "publishedAt": "2026-11-19"
         }
@@ -103,7 +103,7 @@
         6,
         12
       ],
-      "marketCap": 9369114624,
+      "marketCap": 9629972480,
       "specialDividendSuspected": true,
       "priceDate": "2026-12-08",
       "businessSummary": "ValueCommerce Co., Ltd. provides marketing solutions in Japan. It operates through three segments: Marketing Solutions Business, EC Solutions Business, and Travel Tech Business. The company provides performance-based advertising. It offers click-based advertising and CRM tools for online mall stores; and DYNA IBE, a hotel reservation system provided for accommodation facilities such as hotels and inns. In addition, the company provides DYNA PMS, a hotel management system; VLINK, a social commerce platform; monicam and Cast book, an influencer marketing solution; B-Space, an EC site management and support solution; and BUZMA, a subscription-based influencer matching service. The company was formerly known as Transpacific Inc. and changed its name to ValueCommerce Co., Ltd. in November 1999. The company was incorporated in 1996 and is headquartered in Chiyoda, Japan. ValueCommerce Co., Ltd. operates as a subsidiary of Z Holdings Corporation.",
@@ -133,49 +133,92 @@
     },
     {
       "rank": 3,
-      "code": "3134",
-      "name": "Ｈａｍｅｅ",
-      "market": "スタンダード",
-      "sector": "小売業",
-      "sizeCategory": "TOPIX Small 2",
-      "price": 201.0,
-      "dividend": 22.5,
-      "yieldPct": 11.19,
-      "forwardDividend": 3.0,
-      "dividendBasis": "実績(TTM)",
+      "code": "6554",
+      "name": "エスユーエス",
+      "market": "グロース",
+      "sector": "サービス業",
+      "sizeCategory": "",
+      "price": 1139.0,
+      "dividend": 126.0,
+      "yieldPct": 11.06,
+      "forwardDividend": 126.0,
+      "dividendBasis": "直近1期",
       "exMonths": [
-        4
+        9
       ],
-      "marketCap": 3200200192,
-      "specialDividendSuspected": true,
+      "marketCap": 10180162560,
+      "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
-      "businessSummary": "Hamee Corp. engages in the e-commerce and platform businesses for mobile accessories in Japan, Asia, Oceania, North America, and internationally. It is involved in the manufacture, purchase, wholesale, and sale of gaming accessories related products and services; development of cosmetic products and gaming monitors; and development and provision of Next Engine, a cloud-based back-end solution for e-commerce businesses. The company was formerly known as Macrowill Company. The company was founded in 1997 and is headquartered in Odawara, Japan.",
-      "website": "https://hamee.co.jp",
-      "employees": 368,
-      "headquarters": "Odawara",
+      "businessSummary": "SUS Co.,Ltd. engages in the worker dispatching business in Japan. The company provides engineer dispatch and development contracts in the fields of IT, mechanical, electrical, chemical, and biological; AI education and solutions; AR/VR education, solution development, and sales; IT consulting, system development, and implementation support in the ERP field; HR consulting and technology; and other IT-based services. It also offers various products, such as XR Solution; SUS Lab; VR Innovation Academy Kyoto; AI designer training course; and SUZAKU, a talent management system. The company was formerly known as Japan Staff Leasing Co., Ltd. and changed its name to SUS Co.,Ltd. in October 2013. SUS Co.,Ltd. was incorporated in 1999 and is headquartered in Kyoto, Japan.",
+      "website": "https://www.sus-g.co.jp",
+      "employees": 0,
+      "headquarters": "Kyoto",
       "news": [
         {
-          "title": "Hamee株式会社",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91c1FMQWV1UUMxSFRKY0VVUkNYa0haSElWcENUbXpMU3UtWWRPbkdySjloZ3RSeElqRGtlX1h2bUplNlpfRWNXQkhrY0ExNFdubllxTmZiUHo?oc=5",
-          "source": "Hamee株式会社",
-          "publishedAt": "2026-12-04"
+          "title": "株式会社エスユーエス：2026年9月期決算説明会文字起こし（6）",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcjMzSzBjMVBMVVI0amp3X2hOUV9YMVN1WWdRUXFyOE8wQW5mdTFlRGlIbFdMSVpNYnpKajBBSkV6Y3FuZmFjTjAyblkxSDduU18tR3I5TVdXQ3JxRjA0OWdXWTk?oc=5",
+          "source": "TradingView",
+          "publishedAt": "2026-12-02"
         },
         {
-          "title": "Ｈａｍｅｅ[3134]：2026年４月期決算短信〔日本基準〕(連結) 2026年6月15日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfYWl5Qk1VQ3pxbkJ6bVdKNzBMbUE1OFNNT3dGQjRsZkhwaDdvaGdpLTdVd3NLN0RWWHJZejg3cFF4MUtTTWFYZWRVZ05NVnEybFBXN2xieHAwSEVDS05QbEJjQW00M2VheFE?oc=5",
+          "title": "エスユーエス[6554]：2026年９月期 決算説明会資料 2026年11月13日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HVmlab1hlUVpUUS1XT1RhQ3RvRnpHRmxrLVVvR210N1pjWmNCYWZ5SEN3WDhxS1pwY0NYdTMteTF4OF9BZTNhc25uZHh2SmZ2Z0JPanlOT1A2amVsN3ZlVlZSbWJoR2M4a2c?oc=5",
           "source": "日本経済新聞",
-          "publishedAt": "2026-06-15"
+          "publishedAt": "2026-11-13"
         },
         {
-          "title": "Ｈａｍｅｅ、今期経常は52％減益、19.5円減配へ",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCMEZBNlowVmVaNFY4M2VqWkFsSlNNcEk3WE5SQ21XcVJ0VWdSME1nNlR3XzRfbE9MQm4wZnQxZ0ctNlh0ZTBZTjg0R3lPTzlWRXc?oc=5",
+          "title": "エスユーエス、今期経常は20％増で4期連続最高益、前期配当を12円増額・今期は1円増配へ",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OY3RLMlU3T2dLRzZOd2gwVl9kVjhQeWFPaUNhSzhMSldOaTRHa3RlM25mV2ZFdUhFLVFFZUVXRTBBZWFoSEctSDlsUGM5dGVSQmc?oc=5",
           "source": "株探",
-          "publishedAt": "2026-06-15"
+          "publishedAt": "2026-11-13"
         }
       ]
     },
     {
       "rank": 4,
+      "code": "6156",
+      "name": "エーワン精密",
+      "market": "スタンダード",
+      "sector": "機械",
+      "sizeCategory": "",
+      "price": 1818.0,
+      "dividend": 200.0,
+      "yieldPct": 11.0,
+      "forwardDividend": 200.0,
+      "dividendBasis": "直近1期",
+      "exMonths": [
+        6
+      ],
+      "marketCap": 9184614400,
+      "specialDividendSuspected": false,
+      "priceDate": "2026-12-08",
+      "businessSummary": "A-One Seimitsu Inc. produces and sells collet chuck products. The company operates in three segments: Collet Chuck Division, Cutting Tool Division, and Automatic Lathe Cam Division. It provides collet chuck/guide bushes used in automatic lathes, general industrial machines, and special machines; re-grinds special cutting tools; cams used in automatic lathes and dedicated machines; and re-polishing and regrinding of cutting tools used in cutting processes. The company was founded in 1970 and is headquartered in Fuchu, Japan.",
+      "website": "https://www.a-one-seimitsu.co.jp",
+      "employees": 107,
+      "headquarters": "Fuchu",
+      "news": [
+        {
+          "title": "エーワン精密[6156]：2026年６月期 決算短信〔日本基準〕(非連結) 2026年8月10日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2LURBakNrekpUNVMtei1jWjRfTTRsRTNjVjYwU3RheEZLVWdlXy1WNThzUjRSeUNnRERhX1ZuaGcxSVYteGhXbGtfS2RwUFVxMUNRNHVpVWRmT1FSbmFZSDBtYmU5RjhZdXc?oc=5",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-08-10"
+        },
+        {
+          "title": "エーワン精密、今期経常は26％増益へ",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QaUkzYUZzTDhhVWhwcTJ4UklpeWxRWFh0bmdrOUJPNnYyQTM4RXZKZ3g0MWkxYm5qMm85WXRrdXlsT05JNWhjSVF6bFVZODlYZXc?oc=5",
+          "source": "株探",
+          "publishedAt": "2026-08-10"
+        },
+        {
+          "title": "6月期決算の\"期末一括･高配当利回り\"5銘柄に注目！",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zYWNWQmVWMTZObUM4LTV4NWtLSDJhM1ZsVXhJWkx4Qng0eDN0Q3k2WFNsUXpRZmZtVU1QSEJiVVZ6Zkg4WHRSSmtqOGtpcUdKSVY1UUs0dw?oc=5",
+          "source": "四季報オンライン",
+          "publishedAt": "2026-06-09"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "code": "6927",
       "name": "ヘリオス　テクノ　ホールディング",
       "market": "スタンダード",
@@ -218,49 +261,6 @@
       ]
     },
     {
-      "rank": 5,
-      "code": "6191",
-      "name": "エアトリ",
-      "market": "プライム",
-      "sector": "サービス業",
-      "sizeCategory": "TOPIX Small 2",
-      "price": 1635.0,
-      "dividend": 160.0,
-      "yieldPct": 9.79,
-      "forwardDividend": 160.0,
-      "dividendBasis": "実績(TTM)",
-      "exMonths": [
-        9
-      ],
-      "marketCap": 32236840960,
-      "specialDividendSuspected": false,
-      "priceDate": "2026-12-08",
-      "businessSummary": "AirTrip Corp. engages in the online travel agency business in Japan. The company operates AirTrip, a website that allows users to compare and book domestic and international travel content, and offers domestic and international airline tickets and hotel products to other media outlets as travel content. It also offers inbound travel agency services and Wi-Fi router rental services for tourists visiting Japan, as well as e-mail magazine distribution, live distribution, and web media services. In addition, the company provides Kanzashi Cloud, a comprehensive accommodation plan management tool, and Wakizashi Cloud, an automation tool for cancellation fee collection. Further, it engages in IT offshore development and investment businesses, as well as regional revitalization projects, including tourism and HR tech. Additionally, the company operates a matching platform for recruitment talent, engages in the car rental business, and provides education and training for engineers and career support. The company was formerly known as Evolable Asia Corp. and changed its name to AirTrip Corp. in January 2020. AirTrip Corp. was incorporated in 2007 and is based in Tokyo, Japan.",
-      "website": "https://www.airtrip.co.jp",
-      "employees": 0,
-      "headquarters": "Tokyo",
-      "news": [
-        {
-          "title": "エアトリ[6191]：2026年９月期決算短信〔ＩＦＲＳ〕(連結) 2026年11月13日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ReGJnUUp4b3EtUGRRbExCbExWUWxNaDFfM1lZSUJpeXVERURzbWNNOTZWd0VJejFsTEpkTnM0bVU1b3RtM2psVS1vNnhWNm9pSTR0RW0wQzJzcUc0TDBZSHF4WF9lX3FleVE?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "title": "【エアトリ FY2026 Q4 決算説明会】エアトリ、営業利益50億円を前倒し達成 「エアトリ100」で100億円目指す 配当性向100%・総額100億円還元へ",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TaXVsd1V2bm5sVVFHc1JfS2F1UFUtcURaSWZqdjAyVjJKVnBKOUJzSTNRa2NBeE1WS3YtX3pFSmxPdDlMbmxlUTF1amlxYWhvMEhPbklWX1pLM01hTnJF?oc=5",
-          "source": "BigGo ファイナンス",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "title": "エアトリ、10-6月期(3Q累計)最終は35％増益・通期計画を超過",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iVXNGSTdWTkRDZDIxbU11WGEtS2xFRjA4bFRlTVhyaGE3clRYdmJRVjl0OWU0MmVLZmF1QnVJTE56TUZZMC1aQldmT2NacVdyVGc?oc=5",
-          "source": "株探",
-          "publishedAt": "2026-08-14"
-        }
-      ]
-    },
-    {
       "rank": 6,
       "code": "3548",
       "name": "バロックジャパンリミテッド",
@@ -275,7 +275,7 @@
       "exMonths": [
         2
       ],
-      "marketCap": 15840313344,
+      "marketCap": 16129634304,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "Baroque Japan Limited, together with its subsidiaries, engages in the retail and wholesale of apparel and accessories in Japan, China, Hong Kong, South Korea, and the United States. It designs and sells clothing apparel for women, men, and kids, as well as fashion and home accessories under various brands, including MOUSSY, SLY, SHEL'TTER, rienda, AZUL BY MOUSY, RODEO CROWNS WIDE BOWL, ENFÖLD, STACCATO, RIM.ARK, någonstans, R4G, STYLEMIXER, LAGUA GEM, HeRIN.CYE, SHEL'TTER GREEN, TUIN greenery, MOUSSY VINTAGE, and OUTLET. The company is also involved in quality, brand, and trademark management businesses. It sells its products through retail and web stores. The company was formerly known as Baroque Holdings Co., Ltd. and changed its name to Baroque Japan Limited in February 2008. Baroque Japan Limited was founded in 2000 and is headquartered in Meguro, Japan.",
@@ -319,7 +319,7 @@
         6,
         12
       ],
-      "marketCap": 22337396736,
+      "marketCap": 22206001152,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "FAN Communications, Inc. develops Internet advertising related businesses in Japan. It operates through two segments, CPA Solutions Business and Strategic Business. The company offers affiliate advertising through A8.net, and CPI advertising service through A8, a smartphone app. In addition, the company operates GERA, a comedy radio app; YOOR, an online community service; N-INE, a digital marketing process optimization support service; and LUMOSBUZZ, a corporate project platform for short video creators, as well as supports social media marketing with a focus on TikTok. FAN Communications, Inc. was incorporated in 1999 and is headquartered in Tokyo, Japan.",
@@ -328,10 +328,10 @@
       "headquarters": "Tokyo",
       "news": [
         {
-          "title": "ファンコミュニケーションズ[2461]：機関投資家・アナリスト向け決算説明会オンライン開催のお知らせ 2026年10月27日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93alotV2J5YjBMc3d6c0UzM1RmUDMwSTRnWnJYQnJQcE90STBzb3BwUmZiNTIzajIzOHd1V212bUdiZkxvXzNTaWVVVkdseGFlTFNEa0hKbHF1cTdhV0d6LURFemVRbTRHM1E?oc=5",
+          "title": "ファンコミ",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQRTJ5Mzg3cTNwc3NJb0xiWklxeEtvelpxNmlyRWpPUkhJYVQwS2JCUklaMWNNdVZXZGtoQTFYa0RVenlER3dESWgxdURxVVJhR2pjN1FVenM3VTFMX3d3NDljRVJXbkt2UGc?oc=5",
           "source": "日本経済新聞",
-          "publishedAt": "2026-10-27"
+          "publishedAt": "2026-11-09"
         },
         {
           "title": "ファンコミ、今期経常を一転41％減益に下方修正",
@@ -349,50 +349,6 @@
     },
     {
       "rank": 8,
-      "code": "7505",
-      "name": "扶桑電通",
-      "market": "スタンダード",
-      "sector": "卸売業",
-      "sizeCategory": "",
-      "price": 1628.0,
-      "dividend": 136.0,
-      "yieldPct": 8.35,
-      "forwardDividend": 136.0,
-      "dividendBasis": "直近1期",
-      "exMonths": [
-        3,
-        9
-      ],
-      "marketCap": 19124688896,
-      "specialDividendSuspected": false,
-      "priceDate": "2026-12-08",
-      "businessSummary": "Fuso Dentsu Co., Ltd. engages in the information and communication technology (ICT) business in Japan. The company designs, constructs, sells, and maintains telecommunication, electrical, and information processing equipment; designs, constructs, and manages electrical and communications work; sells computer software, system development, and consulting services; and operates, monitors, and manages customer systems. It offers disaster prevention and mitigation, resident information, internal information, and water bill solutions for government offices and municipalities; electronic medical record and nursing care, medical accounting, comprehensive medical examination, and school lunch support systems for the medical and healthcare industry; library system for schools; production control and sales management for the manufacturing sector; sales management and logistics core systems for the restaurant industry, rice wholesalers, roadside stations and direct sales shops, and wholesale/retail industry; logistics center solutions for the logistics sector; and switching equipment, network construction service, security, information sharing, and others. Fuso Dentsu Co., Ltd. was incorporated in 1948 and is headquartered in Chuo, Japan.",
-      "website": "https://www.fusodentsu.co.jp",
-      "employees": 0,
-      "headquarters": "Chuo",
-      "news": [
-        {
-          "title": "扶桑電通[7505]：2026年9月期決算説明会資料 2026年11月24日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jN3JfVzNsRnlSalFSRm9YTUhSbkNDeHdmN25UckNxaU9hT1JVQnIta2VfcnhxZk9MY292R0MtX3pkNmlZUkZuek55TkFJTnY5MGVIMkJDWDBKUHctN0xSMmtBNmF5Z0VTWGc?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-11-24"
-        },
-        {
-          "title": "扶桑電通、10-6月期(3Q累計)経常が57％増益で着地・4-6月期も17％増益",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBENWotX09sU0lLN2l2Q242b2xqWEZSbUx3LVJQVmRhMnRXODU3M18yMENON3JsQmRTU1dWekpRSDl1MmdqVzJmMUxrTld2bDJFZVE?oc=5",
-          "source": "株探",
-          "publishedAt": "2026-08-10"
-        },
-        {
-          "title": "2026年9月期決算説明会資料 投稿日時： 2026/11/24 15:30[適時開示]",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wRFhYR1FwY2lpN21YZTdiNzE2TzB6dko0OXZ2Zl9JdFZXTXJ4SHp6SS1hV1dhaWQ4bHN6dS1YRjFsZFpkOGc?oc=5",
-          "source": "みんかぶ",
-          "publishedAt": "2026-11-24"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "code": "3299",
       "name": "ムゲンエステート",
       "market": "スタンダード",
@@ -407,7 +363,7 @@
         6,
         12
       ],
-      "marketCap": 34235820032,
+      "marketCap": 34353711104,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "MUGEN ESTATE Co.,Ltd. purchases and resells pre-owned properties in Japan. The company's property portfolio includes investment type properties, such as condominiums and office blocks and residential type properties, including detached houses for families. It engages in the development, leasing, and selling of real estate properties and interior and exterior construction business that includes renovate and refurbish stores, offices, office buildings, rental apartment complexes, and residential properties. The company was incorporated in 1990 and is headquartered in Chiyoda, Japan.",
@@ -416,27 +372,27 @@
       "headquarters": "Chiyoda",
       "news": [
         {
-          "title": "ムゲンエステート[3299]：2026年12月期第3四半期決算短信[日本基準](連結) 2026年11月13日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4UDBnYmlQdUNSM2hFYXkzVEU0cFI5aWFOTHUxNlM3endQZE5QS3dPbFdzQW9DMnJxY2VySGlOcDhfSmNlUzRRUVBtXzFqb0E5d3h2QXMxQkxLeGkteXNXQnR3LWMtUzlZSGc?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-11-13"
-        },
-        {
           "title": "ムゲンエステート---2Q減収なるも、投資用不動産の販売は堅調に推移",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91LXg1cTJRSndVcWhqS1NIdGRrZGtLS1cwRDJYMjNOWHlhT2p1WDBMdHBHZ2tRdlB5bm9xUm5QWTJRU2NHQUdydDdBMmtBdkx0V1V3WTh3UHZZdjZuUlJZbQ?oc=5",
           "source": "株探",
           "publishedAt": "2026-08-10"
         },
         {
-          "title": "【ムゲンエステート FY2026 Q2 決算説明会】ムゲンエステート、中間純利益60.2%減 通期純利益47億円へ下方修正、期末配当は78円→52円に減額",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FZENrakE0eXhEYklzdXdGRkFkREJwcVlON0VZVkxhVmt1Ti1LWEhSSzZXOHVnRlUtcDVEZUwyenlheFg5WnlmakZaRzV0aGtHSW9hbWNSVWVSdlZNZFdF?oc=5",
-          "source": "BigGo ファイナンス",
-          "publishedAt": "2026-08-12"
+          "title": "ムゲンＥ",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4UDBnYmlQdUNSM2hFYXkzVEU0cFI5aWFOTHUxNlM3endQZE5QS3dPbFdzQW9DMnJxY2VySGlOcDhfSmNlUzRRUVBtXzFqb0E5d3h2QXMxQkxLeGkteXNXQnR3LWMtUzlZSGc?oc=5",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-11-13"
+        },
+        {
+          "title": "ムゲンエステート、2026年12月期第2四半期決算について",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fZzhuWUNWV2d5WHl4TDhHY3lRNTJLeUhBUmtTQWVxRng3OXZ0ZUJFdk9xQl9TVmZ5Q3B0aG14Ny1mQnltYVpqZjh4cUQxOFZvMGM0eEpORkUtcWtzRkVXX1hPMXdiMVp6VEE?oc=5",
+          "source": "PR TIMES",
+          "publishedAt": "2026-08-07"
         }
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "code": "2148",
       "name": "アイティメディア",
       "market": "プライム",
@@ -450,7 +406,7 @@
       "exMonths": [
         3
       ],
-      "marketCap": 24518393856,
+      "marketCap": 24635707392,
       "specialDividendSuspected": true,
       "priceDate": "2026-12-08",
       "businessSummary": "ITmedia Inc. engages in the internet media business in Japan. It operates through B to B Media Business and B to C Media Business segments. The company offers lead generation, digital events, premium advertising and brand solutions, and programmatic advertising services. It also provides TechTarget Japan and Keyman's Net for IT news, resources, and membership programs for the installation and purchase of IT products and services; Hacchu Navi for online matching services of IT products, services, and companies; ITmedia marketing for digital marketing trends, products, and services; @ IT for specialized IT information; ITmedia NEWS, ITmedia Enterprise, ITmedia Executive, and ITmedia AI+ for IT news and resources for corporate IT systems; ITmedia Business online for commentary on business news and information to improve work productivity; MONOist for technology explanations and membership programs in the assembly manufacturing field; EE Times Japan and EDN Japan for semiconductor and electronics technology explanations and membership programs; and TechFactory for news, resources, and membership programs for manufacturing companies. In addition, the company offers BUILT for the building and construction industry; Smart Japan for news and resources for the consideration and introduction of energy saving, energy storage, and electricity generation; online exhibitions and seminars; and consulting services on the sale of overseas exhibition reports and marketing. Further, it provides ITmedia Mobile and ITmedia PC USER for news, updates, and reviews on PCs, smartphones, AV equipment, and other digital devices; Fav-Log by ITmedia for purchasing support information for general daily necessities; and Netolabo for internet tips. The company was formerly known as Softbank ITmedia, Inc. and changed its name to ITmedia Inc. in March 2005. ITmedia Inc. was incorporated in 1999 and is headquartered in Chiyoda, Japan. ITmedia Inc. operates as a subsidiary of SB Media Holdings Corp.",
@@ -479,50 +435,7 @@
       ]
     },
     {
-      "rank": 11,
-      "code": "8614",
-      "name": "東洋証券",
-      "market": "プライム",
-      "sector": "証券、商品先物取引業",
-      "sizeCategory": "TOPIX Small 2",
-      "price": 643.0,
-      "dividend": 50.0,
-      "yieldPct": 7.78,
-      "forwardDividend": 50.0,
-      "dividendBasis": "直近1期",
-      "exMonths": [
-        3
-      ],
-      "marketCap": 43601907712,
-      "specialDividendSuspected": false,
-      "priceDate": "2026-12-08",
-      "businessSummary": "Toyo Securities Co., Ltd. provides financial products trading services in Japan. The company offers asset management and investment advice; consultancy on capital policies; support for IR; and other services. It is also involved in the buying and selling of securities; entrustment of buying and selling; underwriting and secondary distribution of securities; handling of public offering and secondary distribution of securities; and other financial instruments business activities. In addition, the company offers life insurance services. The company was formerly known as Hiroshima Shoken Shoji K.K. and changed its name to Toyo Securities Co., Ltd. in December 1971. Toyo Securities Co., Ltd. was founded in 1916 and is headquartered in Chuo, Japan.",
-      "website": "https://www.toyo-sec.co.jp",
-      "employees": 632,
-      "headquarters": "Chuo",
-      "news": [
-        {
-          "title": "東洋証券[8614]：2027年3月期 第1四半期決算短信〔日本基準〕(連結) 2026年7月30日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NdHJlcUlxWjFrQTlraHJRQ2tyTDJGbGJQb0tsa2pnb2s3ZDMxdlNrd1E3YnBpWDIySjBVYWdhTGp6V1pTN2ROUFJOaHZSSHlFeW5lLXlBMlZEbm5WUUJ2OU9mNGpiTV95X3c?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-07-30"
-        },
-        {
-          "title": "【東洋証券 FY2026 Q4 決算説明会】東洋証券、営業収益135億円で32％増 手数料急拡大とコスト抑制が奏功 ROE12.9％に急伸",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fZ2kyV3M1N0lNQmpoRU9SUnAwTGtva1o3bzVWUHpCcS1NQWZZRGstRzlfcE44MUtCN29FaGFhMXRwb3ptR2tzRHl3SlYzSmwyMWtGTFJtZi1naFdsd1Nz?oc=5",
-          "source": "BigGo ファイナンス",
-          "publishedAt": "2026-07-05"
-        },
-        {
-          "title": "東洋証券、非開示だった上期経常は2.2倍増益へ",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UUXFMMTV0SVN5QlRXMExnWXRaOWpaY2s4OG9mdUx2eVJJMHluYlByaElrSTByM1d5ZENheU1OMVFOT1Q0SG1nYlNJUUpGbjVPX0E?oc=5",
-          "source": "株探",
-          "publishedAt": "2026-10-15"
-        }
-      ]
-    },
-    {
-      "rank": 12,
+      "rank": 10,
       "code": "8125",
       "name": "ワキタ",
       "market": "プライム",
@@ -537,7 +450,7 @@
         2,
         8
       ],
-      "marketCap": 95666135040,
+      "marketCap": 95914745856,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "Wakita & Co.,LTD., engages in the construction equipment, trading, and real estate businesses in Japan and internationally. The company rents generators, welders, and compressors; cars and vehicle machines; road compaction machines; concrete equipment, light machinery tools, earthmoving and heavy machinery, and machines for soil improvement and foundation construction; submersible pumps and water treatment equipment; and small lifting, carrying, and house equipment. It also provides storage batteries, welding and washing machines, floodlights and LED floodlights, blowers, plate compactors, blades, portable band saws, vacuum and compact cleaners, evaporative and spot coolers, brush cutters, trucks, oil-fired portable heaters, and small snow blowers. In addition, the company offers pile construction management systems; and used construction machines. Further, the company engages in the sale of karaoke-related video and audio equipment; and sale and rental of nursing care products and equipment. Additionally, it engages in rental office buildings and rental apartments, hotel management, and condominium sales businesses; sale, leasing, import, and export of cargo handling equipment; sale and rental of outdoor toilet units; crane lifting business; and sale and rental of surveying equipment. Wakita & Co.,LTD. was incorporated in 1949 and is headquartered in Osaka, Japan.",
@@ -561,12 +474,12 @@
           "title": "株式会社ワキタ 2026年2月期 決算説明会（WEB開催）",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6cnhub0dNUnc5U29nSGpUZGxfSFg5WllMSVE5WWdLdGV1VHY1V3A3ekJIWFlycGdDV0cwYjdqQ1Awb29OVzZIaUplS1ZJMWdidGFjbWpyR04wMGtTWF9uZlZoeUs2MGVrMkNmNGQtVFFwZ1NOTFRfNlVfUU8?oc=5",
           "source": "BigGo ファイナンス",
-          "publishedAt": "2026-07-06"
+          "publishedAt": "2026-04-19"
         }
       ]
     },
     {
-      "rank": 13,
+      "rank": 11,
       "code": "3245",
       "name": "ディア・ライフ",
       "market": "プライム",
@@ -580,7 +493,7 @@
       "exMonths": [
         9
       ],
-      "marketCap": 42528493568,
+      "marketCap": 42981457920,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "Dear Life Co.,Ltd. engages in the real estate business in Japan. The company develops residential, commercial, and office buildings; provides real estate planning, design, and construction services, etc.; and invests in real estate properties. It also involved in the sales promotion and dining businesses. Dear Life Co.,Ltd. was incorporated in 2004 and is headquartered in Chiyoda, Japan.",
@@ -601,15 +514,59 @@
           "publishedAt": "2026-09-24"
         },
         {
-          "title": "ディアライフ",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpVDBCb3ZSMjNXLUszeXZmUGhGeHZkR21ZdnB6aUViZlE4YkxGUTJ5ejN5RTFma1diWTFfTlVqTkRoWFY5cWhGb0FLcllLelRiaVFtRV9adlpFaTZ6bkJpZVRZX19nWnJPZHc?oc=5",
-          "source": "日本経済新聞",
+          "title": "ディアライフ、4-6月期(3Q)経常は2.3倍増益",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45eUFqSzFlbHpSWTF4UzN5VjVFZmZKaHVFUG5aNUFMR3c4bU1ycnpRcnRuaTZtazlxejRVRkJOelphRGs0RUlNal9qOGhpVWZUREE?oc=5",
+          "source": "株探",
           "publishedAt": "2026-08-13"
         }
       ]
     },
     {
-      "rank": 14,
+      "rank": 12,
+      "code": "8705",
+      "name": "日産証券グループ",
+      "market": "スタンダード",
+      "sector": "証券、商品先物取引業",
+      "sizeCategory": "",
+      "price": 200.0,
+      "dividend": 15.0,
+      "yieldPct": 7.5,
+      "forwardDividend": 6.0,
+      "dividendBasis": "実績(TTM)",
+      "exMonths": [
+        3,
+        9
+      ],
+      "marketCap": 10010426368,
+      "specialDividendSuspected": true,
+      "priceDate": "2026-12-08",
+      "businessSummary": "Nissan Securities Group Co., Ltd., together with its subsidiaries, engages in the financial instrument and commodity future trading businesses in Japan. The company is also involved in financial instruments intermediation, financial instruments brokerage, information distribution, and fund management businesses. In addition, it engages in buying and selling of securities, brokerage and agency, underwriting and secondary distribution of securities, and public offering; handling secondary offerings; accepting entrustments for transactions in commodity markets; and act as an intermediary for entrustments. The company was formerly known as Okato Nissan Secs Holdings Inc. and changed its name to Nissan Securities Group Co., Ltd. in July 2022. Nissan Securities Group Co., Ltd. was founded in 1948 and is headquartered in Chuo, Japan.",
+      "website": "https://www.nissansec-g.co.jp",
+      "employees": 254,
+      "headquarters": "Chuo",
+      "news": [
+        {
+          "title": "日産証券グループ[8705]：2027年３月期第１四半期決算説明資料 2026年8月6日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56T1VSVnV2Zl84emozVUlQTmNPNi1KSkVxZEFZeTFIN3Zpb3NxMldqX0F4VTJpb3hoTnVlXzNHWDl5a3otZVIwWENEQ0wxci1rbjFTRjVNVEJFaUFmc1dTeGpVZ01GdnlMUFE?oc=5",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-08-06"
+        },
+        {
+          "title": "日産証券Ｇ、4-6月期(1Q)最終は74％減益で着地",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GR1l2czFvak01SVVXaUZkbHNST2tZRFR3Y29jeEtmUkxvUkpsUm1kTy1Wb2c0c2tleWhHMnNwZ3kxS18tS2RHVWhENkdocWdndHc?oc=5",
+          "source": "株探",
+          "publishedAt": "2026-08-06"
+        },
+        {
+          "title": "日産証券グループ（8705）2026年10月の月次業績等（速報）に関するお知らせ",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HS1VOYXlEWVEwOS1waGVrQXhpYmcwVHR4QkxrUUstdlZuQlNXekN2QzNlNy1zaFZzb1lHdnlaZ1FkVEZxRldmQzFhMjhlbUdNWDdVcXJwYw?oc=5",
+          "source": "四季報オンライン",
+          "publishedAt": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "rank": 13,
       "code": "9733",
       "name": "ナガセ",
       "market": "スタンダード",
@@ -624,7 +581,7 @@
         3,
         9
       ],
-      "marketCap": 51386716160,
+      "marketCap": 51195686912,
       "specialDividendSuspected": true,
       "priceDate": "2026-12-08",
       "businessSummary": "Nagase Brothers Inc. provides educational services in Japan. The company operates cram and preparatory schools for students preparing for entrance exams, as well as swimming lessons and fitness clubs. It also provides educational programs for elementary, junior high, and high school students; educational services for university students and working adults; tutoring and individualized instruction services for elementary, middle, and high school students; digital education content, such as IT passport preparation courses for large corporations; language and DX human resource development training; and online lessons and tests. In addition, the company engages in educational book publishing; online school; English language schools for children; and international business activities. Nagase Brothers Inc. was founded in 1971 and is headquartered in Musashino, Japan.",
@@ -653,138 +610,7 @@
       ]
     },
     {
-      "rank": 15,
-      "code": "7291",
-      "name": "日本プラスト",
-      "market": "スタンダード",
-      "sector": "輸送用機器",
-      "sizeCategory": "",
-      "price": 439.0,
-      "dividend": 32.5,
-      "yieldPct": 7.4,
-      "forwardDividend": 25.0,
-      "dividendBasis": "実績(TTM)",
-      "exMonths": [
-        3,
-        9
-      ],
-      "marketCap": 8209008128,
-      "specialDividendSuspected": false,
-      "priceDate": "2026-12-08",
-      "businessSummary": "Nihon Plast Co., Ltd., together with its subsidiaries, engages in the manufacture, processing, repair, and sale of automotive parts in Japan, China, Mexico, the United States, and internationally. The company offers safety parts, including steering wheels and airbag modules; interior parts, such as instrument panel systems, ventilators, glove boxes, console boxes, cup holders, air conditioner ducts, shift knobs, and pillar garnishes; and exterior parts, which include cowl top covers, fender protectors, wheel resonators, air spoilers, front under covers, and battery component parts. It is also involved in the manufacture, processing, repair, and sale of synthetic resins, and die-cast metal molds and machinery; manufacture and sale of packing products for various types of machines, as well as chemical products; and design, manufacture, and sale of electrical components for the amusement industry. In addition, the company offers NPORUS, a recycled urethane material. Nihon Plast Co., Ltd. was incorporated in 1945 and is headquartered in Fujinomiya, Japan.",
-      "website": "https://www.n-plast.co.jp",
-      "employees": 5588,
-      "headquarters": "Fujinomiya",
-      "news": [
-        {
-          "title": "日本プラスト[7291]：2027年３月期 第１四半期決算短信 〔日本基準〕（連結） 2026年8月7日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRSVV2Z3EzaHJFUlJHYVdweTM4djJUSFJDRWdzZ1I5LVZ6eXVjWnR0MXZSejlzMmlzejg5amtvVzZtMnpXNlc0RG9sV2lIQUlJTWNuZkRLOEpiR2VNQl91Z2VsckVRS1gzU1E?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-08-07"
-        },
-        {
-          "title": "日本プラスト、上期経常は18％減益で着地",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKWURtNzhwbUVBOXN6c0xOWVVybjV1M2pITFlWaDF6MFdxcVBRWFV4TnQtSi1jTjhUOEJ6MHA2MEstSFlIY2pLRHhjb0g4UlFCZ2c?oc=5",
-          "source": "株探",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "title": "決算:日本プラストの26年4〜9月、営業益7％増 日本や北米で増収",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oZXJHcHlWZUxDLVhUQ2tCczJ1X0pfSEFocy0tNkY0d3ZFZDJfZ1N4bE1MSXNTZTJobEI2MFNiTzFUcXBfVzJ2RTZ6enRlY1JRaF9QNHVCdEZQUGVCT2NWNllYU1ppR2pHUHFnSw?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-11-13"
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "code": "6180",
-      "name": "ＧＭＯメディア",
-      "market": "グロース",
-      "sector": "サービス業",
-      "sizeCategory": "",
-      "price": 3260.0,
-      "dividend": 241.0,
-      "yieldPct": 7.39,
-      "forwardDividend": 210.0,
-      "dividendBasis": "実績(TTM)",
-      "exMonths": [
-        12
-      ],
-      "marketCap": 5828250624,
-      "specialDividendSuspected": false,
-      "priceDate": "2026-12-08",
-      "businessSummary": "GMO Media Inc., together with its subsidiary, GMO Beauty, Inc., engages in the media, solutions, and content businesses in Japan, Singapore, and internationally. The company develops and operates Internet media, including Koeteko, an education and learning-related media business that provides options for education and skill development; Kirei Pass, which allows users to receive cosmetic medical treatments, and search and make reservations at clinics; Point Town, a point activity service; Squid tempura platform; Easy Game Box, which offers casual HTML5 games; Kumapon, a coupon site; Puri-Novel, a novel posting service; and Hobby Navi, a search service for hobbies and learning experiences and classes. It also offers GMO Repeatas, which supports the construction of point sites; Afitown, which operates performance-based advertisement distribution services; Kirei Pass Connect, a digital transformation support tool for various in-clinic operations; Coeteco college, a sales and management service; and Gifuko, a tool for gift promotion campaign implementation, as well as creates and provides content that supports learning. The company was formerly known as GMO Mobile and Desktop, Inc. and changed its name to GMO Media Inc. in May 2005. The company was incorporated in 2000 and is based in Shibuya, Japan. GMO Media Inc. operates as a subsidiary of GMO internet group, Inc.",
-      "website": "https://www.gmo.media",
-      "employees": 208,
-      "headquarters": "Shibuya",
-      "news": [
-        {
-          "title": "ＧＭＯメディア(株)【6180】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vMUhKdFlvVGFtemRhclV5N3hhblJWZUU3dTFFNEU1clRLOG1SaWtYeHdIVDg3VEY4cHZBQ090WVV2YjRRdnBmLTduai1LTU9oSUN3ZS0zb2xpek1RX3VMVVRheHBaQVNDTTQyRlhHRG5Tc3dlU3c?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "publishedAt": "2026-12-03"
-        },
-        {
-          "title": "ＧＭＯメディ",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlRGw2SGdkaWFVQi1xUFVscVowZ0VFNHZLa013aHhLTXpZYUZNSVgyVzE1c283c2FFU21YUDR5WTh3d0d4M0wyTjk4anpsa0UyUzF5V2pHN1h5Q3h4WWVvUUp5ZGc5VjhwNGc?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "title": "GMOメディア、フロー収益急減で通期営業利益42％下方修正 ストック事業は68％増と明暗",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOVURHN0k5RENadmltOHFPeTd2Q0VZS0h1VXlhX3QtbzNBaU1FZlp6YjNyNjBXc3AzVFVxWUhIcnE2U1kweFZzOFNFaTJ4M3dwVFJGSGZidDVfUWwwWU5lSHd1OWdCNXJhUVE?oc=5",
-          "source": "Media Innovation",
-          "publishedAt": "2026-11-18"
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "code": "7148",
-      "name": "ＦＰＧ",
-      "market": "プライム",
-      "sector": "証券、商品先物取引業",
-      "sizeCategory": "TOPIX Small 1",
-      "price": 1376.0,
-      "dividend": 101.25,
-      "yieldPct": 7.36,
-      "forwardDividend": 89.6,
-      "dividendBasis": "実績(TTM)",
-      "exMonths": [
-        3,
-        9
-      ],
-      "marketCap": 114884935680,
-      "specialDividendSuspected": false,
-      "priceDate": "2026-12-08",
-      "businessSummary": "Financial Partners Group Co.,Ltd., together with its subsidiaries, provides various financial products and services in Japan. It is involved in the leasing fund business for aircraft, marine containers, and ships. The company also engages in the domestic and international real estate fund, as well as insurance, merger and acquisition, aviation, private equity, fractional ownership platform, trust, and securities businesses. Partners Group Co.,Ltd. was incorporated in 2001 and is headquartered in Tokyo, Japan.",
-      "website": "https://www.fpg.jp",
-      "employees": 0,
-      "headquarters": "Tokyo",
-      "news": [
-        {
-          "title": "ＦＰＧ[7148]：2026年9月期 決算説明資料 2026年10月29日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EdnJpdDlVLVZEc0JyNTJweExyaHlnTk01bG5DNzRzdkhQWVh6cjViTjZkUGozRkJzdmQxdzZBR293dFBMVVJFMG1WaTB1YzFrSVpoQmFoMnlUc3pQeU1ySVBnOGl4U3VMeFE?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-10-29"
-        },
-        {
-          "title": "ＦＰＧ、4-6月期(3Q)経常は32％増益",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kYjc5ZG1VcFZSdVFwZGg0eGk0ZHZGOUZiSzJfNVF0S1pqVFJSMHNnMU1IaFIxNXJPV0ZHT0VscndldlJ4Q2Q4Q0Z5RE5SOVI1VkE?oc=5",
-          "source": "株探",
-          "publishedAt": "2026-07-30"
-        },
-        {
-          "title": "FPGが急落､26年9月期業績･配当計画の減額を嫌気",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhRU9oTzdOeE5uQWNUTXNuUkdPMzBocXJiN1BaYm40cVRqVmlkdHBBcHJwb0lPSlRNSENxM2M1ZWhqRHRwT0ZNallZNVJWVHV4X1Nxekg5QQ?oc=5",
-          "source": "四季報オンライン",
-          "publishedAt": "2026-03-27"
-        }
-      ]
-    },
-    {
-      "rank": 18,
+      "rank": 14,
       "code": "2410",
       "name": "キャリアデザインセンター",
       "market": "プライム",
@@ -798,7 +624,7 @@
       "exMonths": [
         9
       ],
-      "marketCap": 11498414080,
+      "marketCap": 11588286464,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "Career Design Center Co., Ltd. provides human resource services in Japan. The company hosts and publishes magazines and events under type Job Hunting name for new graduates; offers paid employment placements under type Job Hunting Agent name; and provides general labor dispatch services under type IT Staffing name. It also operates websites, such as type and Women's Career Change Type for mid-career workers; and career fairs. The company was incorporated in 1993 and is headquartered in Tokyo, Japan.",
@@ -807,10 +633,10 @@
       "headquarters": "Tokyo",
       "news": [
         {
-          "title": "【HRog決算解説】株式会社キャリアデザインセンターの2026年9月期第2四半期決算から見える人材業界の最新トレンドは？",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40bkxtbVlQVUdsWVJycG9kVzlQV0ZkbG8xSHIyVUs3LVptWlJzTlI5bXRSN2NTRnpKTmRwUkwtZEg?oc=5",
+          "title": "【HRog決算解説】株式会社キャリアデザインセンターの2026年9月期通期決算から見える人材業界の最新トレンドは？",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBYN2hHRkRLcHlWU1Q5Yldmc1U0X2dSQ1pHNVh4Z1ZfZC1TcllLcDhFVWdTdlNlY0d1cExlVVhnU3I?oc=5",
           "source": "HRog",
-          "publishedAt": "2026-07-03"
+          "publishedAt": "2026-12-08"
         },
         {
           "title": "キャリアデザ",
@@ -827,7 +653,7 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 15,
       "code": "2483",
       "name": "翻訳センター",
       "market": "スタンダード",
@@ -841,9 +667,9 @@
       "exMonths": [
         3
       ],
-      "marketCap": 6491478016,
+      "marketCap": 6464570368,
       "specialDividendSuspected": false,
-      "priceDate": "2026-12-07",
+      "priceDate": "2026-12-08",
       "businessSummary": "Honyaku Center Inc. provides translation services in Japan and internationally. The company offers translation for patent documents comprising application-related, court-related, and others; and medical documents, including basic research/non-clinical development, clinical development, regulatory submission, and post-marketing. It also provides financial and legal translations comprising finance, legal, disclosure and related documents, and corporate and other documents; and translation services for IT related documents and manuals documents. In addition, the company offers translation of industrial documents, such as R&D, planning, and design documents; production, quality assurance, implementation, and maintenance service documents; sales and marketing documents; and non-manufacturing industry related documents. Further, it provides medical writing, grammar check, transcription, staffing, multilingual contact center, interpreting, foreign patent application services; proofreading and back translation, and foreign patent application services, as well as services related to computer games, apps, and Websites; and prepares drawings. Additionally, the company offers translation services for VISA application documents required to apply for marriage, work, residency, study abroad, and other visas; and DTP, printing, document, and e-book translation related services, as well as pamphlets and catalogues, press releases and newsletters, and presentation documents. The company serves clients in a range of industries, such as auto, mechanical, electronics, pharma, patent, law, finance, R&D, education, and other fields. Honyaku Center Inc. was incorporated in 1986 and is headquartered in Osaka, Japan.",
       "website": "https://www.honyakuctr.com",
       "employees": 540,
@@ -870,7 +696,7 @@
       ]
     },
     {
-      "rank": 20,
+      "rank": 16,
       "code": "1491",
       "name": "中外鉱業",
       "market": "スタンダード",
@@ -884,7 +710,7 @@
       "exMonths": [
         3
       ],
-      "marketCap": 6678727168,
+      "marketCap": 6693089792,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "Chugai Mining Co., Ltd. collects, processes, refines, and retails precious metals in Japan and internationally. The company's Precious Metal Business division procures and recycles precious metals, such as gold and platinum; refines, processes, and sells bare metals; and purchases and sells diamond and jewelry. Its Real Estate Business division engages in procuring, brokering, renting, and managing urban real estate properties, including condominiums, single family homes, land, business properties, and investment properties, as well as in the planning and development of properties. The company's Content Business division is involved in the planning, production, and sale of animation, comics, and game characters, and focuses on planning and development of licensed animated TV characters. Its Machinery Business division procures and sells machine tools comprising mother machinery items, including NC lathes and machining centers; plating machinery, such as punching machines and laser machines; and various pressing machinery for processing and molding. This division also procures and sells pre-owned machine tools and sheet metal processing machinery. Chugai Mining Co., Ltd. was formerly known as Mochikoshi Mine Co., Ltd. and changed its name to Chugai Mining Co., Ltd. in April 1936. The company was incorporated in 1932 and is headquartered in Tokyo, Japan.",
@@ -893,27 +719,115 @@
       "headquarters": "Tokyo",
       "news": [
         {
-          "title": "中外鉱業[1491]：2026年3月期決算短信〔日本基準〕（連結） 2026年5月15日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqV2VVREFXbTNrSk8tZ3V3OFlNTm43a3RINjBLQW9qWU84VVU5VmxfOWpVWk1ZSjg5MWVTeUtUVzJJa3VlUXR0RnB5d2hVTWlUcWoxSFo2REFLczFXdzk5ZlAycFRYdmNOZVE?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-05-15"
-        },
-        {
           "title": "中外鉱、上期経常を68％下方修正",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6ZUpCbmVRMVNfQWtQR2JDSHl5TVNvRW4wS2VDTUFEaFFPTF9lRVc0SVRiOEU1cEFvaDJCSmxNNWpWb3g1aTJZZTJLa3B4bFFiUHc?oc=5",
           "source": "株探",
           "publishedAt": "2026-08-14"
         },
         {
-          "title": "中外鉱",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xNHRQdURYY0JDRVBjZ0hva2JkRk9FLVRVajdjODVzbTlnN1hGVGJUdTJ3LVY1MS15M3hKSU5GSkxUWDYwOG83aXhhSDdLck8wNExnQXFzY3A5MGtVWGFKUDlaa2UzazRoa2c?oc=5",
+          "title": "中外鉱業[1491]：2026年3月期決算短信〔日本基準〕（連結） 2026年5月15日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqV2VVREFXbTNrSk8tZ3V3OFlNTm43a3RINjBLQW9qWU84VVU5VmxfOWpVWk1ZSjg5MWVTeUtUVzJJa3VlUXR0RnB5d2hVTWlUcWoxSFo2REFLczFXdzk5ZlAycFRYdmNOZVE?oc=5",
           "source": "日本経済新聞",
+          "publishedAt": "2026-05-15"
+        },
+        {
+          "title": "中外鉱業、9月中間は営業赤字4億3500万円に転落 貴金属相場の下落と棚卸資産評価損響く 通期予想も大幅下方修正",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2SVgtbFp0UFJ6MG90cERjTkV0M3lRdWZlS2lQZm1mUGRTX1ZiT0QwSVBBREt6eTZDMXFHQW13MU5LX3ZW?oc=5",
+          "source": "gamebiz【ゲームビズ】",
+          "publishedAt": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "code": "7927",
+      "name": "ムトー精工",
+      "market": "スタンダード",
+      "sector": "化学",
+      "sizeCategory": "",
+      "price": 1998.0,
+      "dividend": 143.0,
+      "yieldPct": 7.16,
+      "forwardDividend": 143.0,
+      "dividendBasis": "実績(TTM)",
+      "exMonths": [
+        3,
+        9
+      ],
+      "marketCap": 13771461632,
+      "specialDividendSuspected": false,
+      "priceDate": "2026-12-08",
+      "businessSummary": "Muto Seiko Co., together with its subsidiaries, manufactures and sells plastic parts in Japan, Vietnam, China, Taiwan, Thailand, rest of Asia, and internationally. It operates through Plastic Molding Business and Printed Circuit Board Business segments. The company offers plastic parts for digital home appliances, such as digital and video cameras; for center panel units, including car navigation systems, air conditioners, and audio equipment; and for automotive-related parts, which include ETCs. It also provides molds for injection molding and pressing. In addition, the company offers printer paper feed parts and electronic pens; and technical support services. Further, it engages in the design, inspection, and sale of printed circuit boards. Muto Seiko Co. was founded in 1956 and is headquartered in Kakamigahara, Japan.",
+      "website": "https://www.muto.co.jp",
+      "employees": 2975,
+      "headquarters": "Kakamigahara",
+      "news": [
+        {
+          "title": "ムトー精工[7927]：2027年３月期第１四半期決算短信〔日本基準〕（連結） 2026年8月6日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43S1lrc2JIUV8zNldYMXpuN2w4UjdYb2ZjTVJwaE9UOUZyM29NaUlNMERPeDdNZ0hhQXR0MWVRNkY0bWNHT1ZvQzBMM1h3VFM2dl9FNy1ycElYZ21fcXlCMDR6VUpPU1d6UHc?oc=5",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-08-06"
+        },
+        {
+          "title": "ムトー精工、4-6月期(1Q)経常は25％減益で着地",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BbExFT1NKWHFwOTR3T0wwMDBVS2pid0FGQ3V5NWZ2ZWxZdzVSVjN3ZXVfQm53OVV4em5wRDNQYVNoRU8ybmQxcUR2cFNlRDFsZ0E?oc=5",
+          "source": "株探",
+          "publishedAt": "2026-08-06"
+        },
+        {
+          "title": "【決算速報】ムトー精工は増収増益 27年3月期第2四半期（中間期）：ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdVdiVWZyaEJrY25JOThuTWFRZjNhSEJEWkRSMGdsN2lSaHVEVzhkTUQ1MEMxcmZxU2ZQWlZ1c2tsMk00T0lQbDdoRElCU0ZfUGJiN0ZvR3ExVEVlZVdr?oc=5",
+          "source": "中日BIZナビ",
           "publishedAt": "2026-11-12"
         }
       ]
     },
     {
-      "rank": 21,
+      "rank": 18,
+      "code": "8897",
+      "name": "ＭＩＲＡＲＴＨホールディングス",
+      "market": "プライム",
+      "sector": "不動産業",
+      "sizeCategory": "TOPIX Small 1",
+      "price": 385.0,
+      "dividend": 27.0,
+      "yieldPct": 7.01,
+      "forwardDividend": 27.0,
+      "dividendBasis": "実績(TTM)",
+      "exMonths": [
+        3,
+        9
+      ],
+      "marketCap": 51445121024,
+      "specialDividendSuspected": false,
+      "priceDate": "2026-12-08",
+      "businessSummary": "MIRARTH HOLDINGS,Inc. engages in the real estate business in Japan. It plans, develops, sells, and trades in condominiums under the Leben and Nebel brands; detached housing sales business; real estate asset liquidation business; renovation and resale business; and provides real estate asset management, condominium management, and brokerage services. The company also engages in the renewable electric power generation and sales, as well as the provision of investment opportunities and asset management services to various investors. In addition, it is involved in the construction business; and hotel management business under the Hotel the Leben brand name. The company was formerly known as Takara Leben Co., Ltd. and changed its name to MIRARTH HOLDINGS,Inc. in October 2022. The company was incorporated in 1972 and is headquartered in Tokyo, Japan.",
+      "website": "https://mirarth.co.jp",
+      "employees": 1475,
+      "headquarters": "Tokyo",
+      "news": [
+        {
+          "title": "ＭＩＲＡＲＴＨホールディングス[8897]：2026年３月期 決算短信〔日本基準〕（連結） 2026年5月15日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMzlLNkZLTUY0WVFCekYyNFllblJrQmhIWm02bHBVOG13WE9WbmlrcVR6UDJmNkZsUy1UN2dsSXdnQXhRYWw0d3k2YVlTZ2huQUVGTTZERzJCZnA1dmpxVTFELWZXQ055a3c?oc=5",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-05-15"
+        },
+        {
+          "title": "ミラースＨＤ、4-6月期(1Q)経常は黒字浮上で着地",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MWVIa0Z5SUVTNnEwM2t3ZkF4WHVSZ1ZPUlQyTUdURHFIWks2bTY5MTg4di1FRWMzQ1BDbEJoUHpfdlRPbnBJTXJIY1YxamhLVHc?oc=5",
+          "source": "株探",
+          "publishedAt": "2026-08-07"
+        },
+        {
+          "title": "【速報版】MIRARTHホールディングス株式会社 2026年3月期決算説明",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13aENfMkV4QlptQ0Yyemp1YktkWGU3TkVxdFhIVUFxaFZPUWxyM0FIY0ZxbmU0OTZpZkRaN3o3SlRPdi0wYlY5M1VGaTZVU24zb2c?oc=5",
+          "source": "ログミーFinance",
+          "publishedAt": "2026-05-21"
+        }
+      ]
+    },
+    {
+      "rank": 19,
       "code": "483A",
       "name": "テラテクノロジー",
       "market": "スタンダード",
@@ -928,9 +842,9 @@
         3,
         9
       ],
-      "marketCap": 3232363264,
+      "marketCap": 3291471104,
       "specialDividendSuspected": false,
-      "priceDate": "2026-12-07",
+      "priceDate": "2026-12-08",
       "businessSummary": "Tera Technology, Inc. provides design, operation, and maintenance of information systems in Japan. The company offers electronic application system for local governments, billing acceptance system for care service providers, government integrated portal system, electronic approval system, support for big data operations in public institutions, and grant application system. It also provides mobile phone nationwide network design and management; music and video clip distribution system; telematics systems for commercial vehicles; authentication system for wi-fi hotspots; virtual network construction and control system; customer information DWH System; terminal configuration web system; location services for carriers; and carrier application infrastructure system. In addition, the company offers TV shopping e-commerce site development; e-commerce site development for individuals and corporations; magazine production support and department store point service system; delivery status management system for courier services; member site for healthcare professionals; customer management system for cosmetics manufacturers; infrastructure construction for cloud service providers; migrating existing systems to the cloud; and core systems for internet service providers. Further, it provides system environment to link multiple business processes; and designing mechanism to strengthen access restrictions to bank servers. Additionally, the company engages in the development of software and applications to be embedded in automotive equipment, industrial machinery, and other devices; in-house development and service deployment services under the ChatCo! Name. It serves public, communications, information services, finance, and manufacturing and others. The company was formerly known as Terra International Co., Ltd. and changed its name to Tera Technology, Inc. in February 2016. Tera Technology, Inc. was incorporated in 1991 and is headquartered in Toshima, Japan.",
       "website": "https://www.teratech.co.jp",
       "employees": 389,
@@ -957,7 +871,7 @@
       ]
     },
     {
-      "rank": 22,
+      "rank": 20,
       "code": "1965",
       "name": "テクノ菱和",
       "market": "スタンダード",
@@ -972,7 +886,7 @@
         3,
         9
       ],
-      "marketCap": 110459920384,
+      "marketCap": 114273124352,
       "specialDividendSuspected": true,
       "priceDate": "2026-12-08",
       "businessSummary": "Techno Ryowa Ltd. engages in the design, construction, and maintenance of environmental control systems, air conditioning and sanitary equipment technology primarily in Japan. The company offers industrial equipment, including clean systems, temperature/humidity control systems, energy/resource conservation equipment, spot air conditioning systems, industrial wastewater/air treatment facilities, refrigeration/low-temperature equipment, production process operations, clean effluent processing plants, and nuclear power-related equipment. It also provides general building equipment comprising general air conditioning equipment, plumbing systems, disaster prevention/fire extinguishing systems, wastewater treatment systems, district cooling/heating products, and co-generation systems. In addition, the company is involved in the provision of equipment maintenance services, such as equipment diagnosis and overhaul maintenance; design/construction of building ancillary equipment; and manufacture/sales of related machinery. Techno Ryowa Ltd. was incorporated in 1949 and is headquartered in Tokyo, Japan.",
@@ -981,27 +895,27 @@
       "headquarters": "Tokyo",
       "news": [
         {
+          "title": "【Techno Ryowa FY2026 Q2 決算説明会】テクノ菱和、受注高58.7%増の889億円と急拡大も営業利益22.6%減、大型工事反動で一般ビル設備が足枷",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jdXcxdHhxWlVrSzg3bGE3R2VIVkIxQThLYlQ4c014Y1JXMF9TSVJpVnVROWF2SjNZQnVCeVRkQ0tSbkg2SUJLbmpNY1JzbGtNa1hYZTJrWlAtNzF2eUdr?oc=5",
+          "source": "BigGo ファイナンス",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "title": "Techno Ryowa Ltd. 2027年3月期第2四半期決算説明会",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QcFhRbkhIbVppVDVYemMtUExWamcxYU9tZmVCcWdIMFRxRV9NeGpJNzRRMkpycmY1V2hET3Zha3JTRERMYzFsUlBKX2xMVkloVGhTckFQUmlsQTRIXzBZSmxZa0pOYnZiYlRBVFR0cF9jOTFiSVJYY0tTbFQ?oc=5",
+          "source": "BigGo ファイナンス",
+          "publishedAt": "2026-12-08"
+        },
+        {
           "title": "テクノ菱和、4-6月期(1Q)経常は20％増益で着地、今期配当を実質増額修正",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FLXV1ZWRvLW93V19tVFdjTDJjY1k1SnU2WVJVWFNnMjRQdFREN24wd0paT1pVeU0teVNKbzM3RFdlalcyOWc1bks2WU44LWljYUE?oc=5",
           "source": "株探",
           "publishedAt": "2026-08-05"
-        },
-        {
-          "title": "テクノ菱和[1965]：2027年3月期 第1四半期決算短信〔日本基準〕(連結) 2026年8月5日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91b3FGWlVFT1czUWt1YXIwTFI5SWNkMFJBdWtWQ0dsQXdJRDUwbXBfVFRabDBxUndJSmRSWFdqcHJGVlYxUUhHRHJ1VWNpN3VVZXp4Um1hQmczZGlNLWcwWHBxWDhaUkd4QlE?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-08-05"
-        },
-        {
-          "title": "【テクノ菱和 FY2026 FY 決算説明会】手持工事高80億円増も大型案件の工期長期化で来期売上高は横ばい、利益率は高水準維持",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01SlUxSlprVmVnV0x0bE5Wblh3MWlSYUkxdkcyWndXal9RV0pweVhyVVhJSmJNTk85OUxTdDNtRW05UkxiT3E3cHNvLWFSWExJVEd1RFlxSm5SbzFIUHpR?oc=5",
-          "source": "BigGo ファイナンス",
-          "publishedAt": "2026-07-05"
         }
       ]
     },
     {
-      "rank": 23,
+      "rank": 21,
       "code": "3205",
       "name": "ダイドーリミテッド",
       "market": "スタンダード",
@@ -1015,7 +929,7 @@
       "exMonths": [
         3
       ],
-      "marketCap": 19912380416,
+      "marketCap": 19994775552,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "Daidoh Limited manufactures and sells ready-made men's and women's clothing and accessories in Japan. The company offers custom made clothing products, knitted yarns, worsted fabrics, apparel, and other. It also provides OEM, as well as import and export services. In addition, the company manufactures, sells, and retails yarns, fibrous materials for apparel, and apparel. Further, it sells its products under the NEWYORKER, Brooks Brothers, and House Tartan brand names. Further, the company is involved in the leasing of real-estate properties, such as shopping center stores, office buildings, and commercial facilities. The company was founded in 1879 and is headquartered in Tokyo, Japan.",
@@ -1030,65 +944,64 @@
           "publishedAt": "2026-11-11"
         },
         {
-          "title": "ダイドーリミテッド、中間期で21期ぶり営業黒字 「モモタロウジーンズ」がけん引",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HaWRJZzEwYjF4NTBSTUROOGphNEdCWFB5bmpUSGs0bEFfWW9mNWlYakpFellZY2JxUVdwQzJDVG9XbklWdktvaFhxcWNxTHlwenlB?oc=5",
-          "source": "WWDJAPAN",
-          "publishedAt": "2026-11-12"
-        },
-        {
           "title": "ダイドー、上期経常を33％下方修正",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PYjU1UUFCR2tKSGtQR3RraHMxbms2d19Ha2RMRTctUklKc2VkTHJBb0YyS3N6NFhwSzFUbWRBX0lkTUJaOGViTUhmMEw4NVJfYkE?oc=5",
           "source": "株探",
           "publishedAt": "2026-08-07"
+        },
+        {
+          "title": "ダイドーリミテッド、中間期で21期ぶり営業黒字 「モモタロウジーンズ」がけん引",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HaWRJZzEwYjF4NTBSTUROOGphNEdCWFB5bmpUSGs0bEFfWW9mNWlYakpFellZY2JxUVdwQzJDVG9XbklWdktvaFhxcWNxTHlwenlB?oc=5",
+          "source": "WWDJAPAN",
+          "publishedAt": "2026-11-12"
         }
       ]
     },
     {
-      "rank": 24,
-      "code": "9376",
-      "name": "ユーラシア旅行社",
-      "market": "スタンダード",
-      "sector": "サービス業",
+      "rank": 22,
+      "code": "3300",
+      "name": "アンビション　ＤＸ　ホールディングス",
+      "market": "グロース",
+      "sector": "不動産業",
       "sizeCategory": "",
-      "price": 740.0,
-      "dividend": 50.0,
-      "yieldPct": 6.76,
-      "forwardDividend": 50.0,
-      "dividendBasis": "直近1期",
+      "price": 1630.0,
+      "dividend": 110.0,
+      "yieldPct": 6.75,
+      "forwardDividend": 224.0,
+      "dividendBasis": "実績(TTM)",
       "exMonths": [
-        3,
-        9
+        6
       ],
-      "marketCap": 2730580736,
+      "marketCap": 12102846464,
       "specialDividendSuspected": false,
-      "priceDate": "2026-12-07",
-      "businessSummary": "Eurasia Travel Co., Ltd. provides travel agency services in Japan and internationally. It engages in planning, arranging, and selling overseas and domestic travel; and acts as an agent for overseas travel insurance. The company was incorporated in 1986 and is headquartered in Chiyoda, Japan.",
-      "website": "https://www.eurasia.co.jp",
-      "employees": 0,
-      "headquarters": "Chiyoda",
+      "priceDate": "2026-12-08",
+      "businessSummary": "AMBITION DX HOLDINGS Co., Ltd., a real estate company, provides property management services in Japan and internationally. It also engages in the development and sale of properties; and rental brokerage and insurance business. Further, it involves in real estate investment business. AMBITION DX HOLDINGS Co., Ltd. was formerly known as Ambition Corporation and changed its name to AMBITION DX HOLDINGS Co., Ltd. in October 2021. AMBITION DX HOLDINGS Co., Ltd. was incorporated in 2007 and is based in Tokyo, Japan.",
+      "website": "https://am-bition.jp",
+      "employees": 417,
+      "headquarters": "Tokyo",
       "news": [
         {
-          "title": "(株)ユーラシア旅行社【9376】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13MGR3WFgySkJIVklVdWZPaVYwWkU5bHNvRV8tc1RIWW5mX1kyWUdjTmtYSzJLZmdDc2xxaGRQbE1vd1VfaWtfeFg2OTcyZFB6Nms3bVpxTFBxNG52cE9EUVlwZ0pJUzJoellKN09qckRwT3lJ?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "publishedAt": "2026-12-06"
-        },
-        {
-          "title": "ユーラシア旅行社[9376]：2026年9月期 決算説明「ログミーFinance書き起こし」公開に関するお知らせ 2026年11月19日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wX25fNW5pZERZOVVtRFh1bWlzQ0lrUjFFSWdBa3VBSXhBcUhJcThxR0J4Z1RSUWxtODBMeGRJVXNBN2p3M1Y1ODhpakRjYkVqWWdyYkhfYmJlekVKMHMtck5VWjBzTDJBU0E?oc=5",
+          "title": "アンビＤＸ",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iTzlWclJ6VFhEYzg0Yjh5MVRqZFhva2JELXBwelcxU2lOMmVST0VOUHhsRnZ5eUlsbVVzeDhPUTdRY1VPT09tNVVkRWVfZjdvbWhpMWN5UUtVWDQ0dC1tZWt1X3hJSEw3eUE?oc=5",
           "source": "日本経済新聞",
-          "publishedAt": "2026-11-19"
+          "publishedAt": "2026-08-13"
         },
         {
-          "title": "ユーラシア旅行社、創業40周年を記念した旅行商品や企画等の販促効果により、営業収益は過去10年間で最高額を更新",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZR3QxQjVmNWNRTU16aTVIRDJWeXZ2RDJUcUs4cjVHTjB0MXJ6UUpqQk1JQkg5enVqS1B0bVNxUmJiQzZHUHdjX2Z3WDZCMDhCOWc?oc=5",
-          "source": "ログミーFinance",
-          "publishedAt": "2026-11-19"
+          "title": "アンビＤＸ、今期経常は20％増で2期ぶり最高益、2円増配へ",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4cG1TMUpQRm9tSzFqbWE3aGVqU0pqMjNxTGVpZkhVdEFVSmJNaFMwZFlGcVNjblRXak8yLXdnSEdxc0c1MGh6RUpxZTZDQWR2VkE?oc=5",
+          "source": "株探",
+          "publishedAt": "2026-08-13"
+        },
+        {
+          "title": "(株)アンビション ＤＸ ホールディングス【3300】：決算説明会書き起こし",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12SG1BdmhHUXFjSXVUMVpKTUhncjVVYzJoejJLUWRWN19XMk9nVW9reVpOVVJVdkdYVWtTM3dwbURjTDRDS0UybTZDM1VqSlY0cm1EelNLanU3NVR3SGNrNzR5TE41RnRDWFhzRGkyMHZrRUViYk5pYQ?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "publishedAt": "2026-10-13"
         }
       ]
     },
     {
-      "rank": 25,
+      "rank": 23,
       "code": "5076",
       "name": "インフロニア・ホールディングス",
       "market": "プライム",
@@ -1103,7 +1016,7 @@
         3,
         9
       ],
-      "marketCap": 716751896576,
+      "marketCap": 725415952384,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "INFRONEER Holdings Inc., together with its subsidiaries, provides infrastructure services in Japan. The company operates through three segments: Building Construction; Civil Engineering; and Paving. It provides constructed on work and related business for multi-dwelling complexes, factories and logistics centers, bridges and tunnels. The company is also involved in manufacturing and sale of asphalt mixture, and related businesses; providing construction work, including pavement; and sales and rental of construction machinery and related businesses. In addition, it engages in business investment in the development, operation, and maintenance; sale of solar and wind power generation projects; and concession projects, such as acquisition of operating rights for public infrastructure, etc. The company was incorporated in 2021 and is headquartered in Tokyo, Japan.",
@@ -1132,93 +1045,7 @@
       ]
     },
     {
-      "rank": 26,
-      "code": "3300",
-      "name": "アンビション　ＤＸ　ホールディングス",
-      "market": "グロース",
-      "sector": "不動産業",
-      "sizeCategory": "",
-      "price": 1630.0,
-      "dividend": 110.0,
-      "yieldPct": 6.75,
-      "forwardDividend": 224.0,
-      "dividendBasis": "実績(TTM)",
-      "exMonths": [
-        6
-      ],
-      "marketCap": 11991539712,
-      "specialDividendSuspected": false,
-      "priceDate": "2026-12-08",
-      "businessSummary": "AMBITION DX HOLDINGS Co., Ltd., a real estate company, provides property management services in Japan and internationally. It also engages in the development and sale of properties; and rental brokerage and insurance business. Further, it involves in real estate investment business. AMBITION DX HOLDINGS Co., Ltd. was formerly known as Ambition Corporation and changed its name to AMBITION DX HOLDINGS Co., Ltd. in October 2021. AMBITION DX HOLDINGS Co., Ltd. was incorporated in 2007 and is based in Tokyo, Japan.",
-      "website": "https://am-bition.jp",
-      "employees": 417,
-      "headquarters": "Tokyo",
-      "news": [
-        {
-          "title": "アンビＤＸ",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iTzlWclJ6VFhEYzg0Yjh5MVRqZFhva2JELXBwelcxU2lOMmVST0VOUHhsRnZ5eUlsbVVzeDhPUTdRY1VPT09tNVVkRWVfZjdvbWhpMWN5UUtVWDQ0dC1tZWt1X3hJSEw3eUE?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-08-13"
-        },
-        {
-          "title": "アンビション DX HD、売上高・営業利益ともに過去最高を更新 賃貸DXプロパティマネジメント事業が業績を牽引",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpSENOcHVYdFdCcnRXUzdybmVmVWF5VjZYN2trM0NxRVM1Y0Y5NXVYRUNlYmpWZEhRZDlHZ24tOERHZjB3d290UEJNRWcta2Q2VUE?oc=5",
-          "source": "ログミーFinance",
-          "publishedAt": "2026-10-13"
-        },
-        {
-          "title": "アンビＤＸ、今期経常は20％増で2期ぶり最高益、2円増配へ",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4cG1TMUpQRm9tSzFqbWE3aGVqU0pqMjNxTGVpZkhVdEFVSmJNaFMwZFlGcVNjblRXak8yLXdnSEdxc0c1MGh6RUpxZTZDQWR2VkE?oc=5",
-          "source": "株探",
-          "publishedAt": "2026-08-13"
-        }
-      ]
-    },
-    {
-      "rank": 27,
-      "code": "7061",
-      "name": "日本ホスピスホールディングス",
-      "market": "グロース",
-      "sector": "サービス業",
-      "sizeCategory": "",
-      "price": 371.0,
-      "dividend": 25.0,
-      "yieldPct": 6.74,
-      "forwardDividend": 25.0,
-      "dividendBasis": "実績(TTM)",
-      "exMonths": [
-        12
-      ],
-      "marketCap": 3087670016,
-      "specialDividendSuspected": false,
-      "priceDate": "2026-12-08",
-      "businessSummary": "Japan Hospice Holdings Inc., together with its subsidiaries, engages in the home hospice business in Japan. It provides nurses, therapists, and caregivers at hospice housing for patients with terminal cancer and incurable diseases; home nursing services; and home care services, including day care services, nursing small-scale multifunction home care, and regular visits and on-demand home care nursing services facilitated by certified care workers and caregivers. The company also provides housing management and nursing care services for elderly. In addition, it is involved in the construction and consultation business. The company was incorporated in 2017 and is headquartered in Chiyoda, Japan.",
-      "website": "https://www.jhospice.co.jp",
-      "employees": 1108,
-      "headquarters": "Chiyoda",
-      "news": [
-        {
-          "title": "日本ホスピスホールディングス(株)【7061】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tbUliNWU5dk9xSGpmLU1RaUpNSHN6SE1YZ0p4Z2lBd0NOMl8zQXFqV014OEd2aXhFWk9QLWdyOE9CT0NOaFpUY29FS1V4SVdKNFdMVlVhM2NRM0pRMUlWVTV6NHhxZFBJM3N4LW1OOXVsbkhURnc?oc=5",
-          "source": "Yahoo!ファイナンス",
-          "publishedAt": "2026-12-03"
-        },
-        {
-          "title": "日本ホスピスホールディングス[7061]：2026年12月期 第３四半期決算短信〔日本基準〕(連結) 2026年11月13日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDTFduSy1rMjZRSGNrZWN2ZktXU1NXOVVBcW1lSldpSmdYX3k5dmxXMXFGbGFWRldYS3N6dGJPLUJ0S3pfRjkydElaZll3OTRUaGZndnVtU1VVbDhlbGlzZWVjRVFtMkd4RGc?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "title": "日本ホスピス、1-9月期(3Q累計)経常が赤字転落で着地・7-9月期も赤字転落",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01dDViUzhlajNvelBoWS14akpGdmp6UzNWa21uSHFoQWpYQUp4S0NFeS12dl9WNFdUWEE5Q2x6V0NKOGc4TG5KalVnbnhPb2pxWlE?oc=5",
-          "source": "株探",
-          "publishedAt": "2026-11-13"
-        }
-      ]
-    },
-    {
-      "rank": 28,
+      "rank": 24,
       "code": "7060",
       "name": "ギークス",
       "market": "スタンダード",
@@ -1233,7 +1060,7 @@
         3,
         9
       ],
-      "marketCap": 5282944512,
+      "marketCap": 5262625792,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "geechs inc., together with its subsidiaries, engages in the IT human resources businesses. It operates through IT Human Resources Business (Domestic), IT Human Resources Business (Overseas), and SeedTech Business segments. The company provides matching services between IT freelance and full-time engineers and companies; and services, such as temporary staffing and recruitment. It also offers comprehensive management systems for the entire process from client personnel procurement to management. The company was incorporated in 2007 and is headquartered in Tokyo, Japan.",
@@ -1242,71 +1069,27 @@
       "headquarters": "Tokyo",
       "news": [
         {
-          "title": "ギークス[7060]：2027年３月期第２四半期決算説明資料 2026年11月13日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16N0hvQWoyU3FCWVNwaVBlTGNCNFNMRWY3NV9ycUdNSGpKXzZQMURFY25vY1JaX1ktajhaaGcySUxzZzNTV3NUR1FranVhVHRLUjk1dkRyX3YxazhqaHhuZi11U0dQajBYTUE?oc=5",
+          "title": "ギークス[7060]：2027年３月期第２四半期決算説明資料 スマホ向けサマリ版 2026年11月13日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkZG1NWENyeWxNZXlzUmVJZjZ1RG5tY19PQXVjaEt1blgtcFN3b1dQSjdJd0hjSkZmZU9rWEgwblZETWVJLUlQSGJZejcxTnhqZm1pNi1PZVpRbjlYRl85dDZvUzFjemFwdHc?oc=5",
           "source": "日本経済新聞",
           "publishedAt": "2026-11-13"
-        },
-        {
-          "title": "【HRog決算解説】ギークス株式会社の2026年3月期通期決算から見える人材業界の最新トレンドは？",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE55a3otbE5fcjdqQkxKVXFiQkwtZTNmaDhKZGdIVVpIN3FxcnY4ajV6eVFBY1lrVElGV0Mtby10NXQ?oc=5",
-          "source": "HRog",
-          "publishedAt": "2026-06-17"
         },
         {
           "title": "ギークス、上期経常が7％減益で着地・7-9月期も6％減益",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhd2J5UWZLM1RhOHpjRGdvSFhBVEhzcXBsQ1lNdFhRaWVZZlAzM0llTWNVbWE2YkhTQWFJV1FTbWJVQU1YX2ZRdWFZUVB1S3VuTVE?oc=5",
           "source": "株探",
           "publishedAt": "2026-11-13"
-        }
-      ]
-    },
-    {
-      "rank": 29,
-      "code": "5852",
-      "name": "アーレスティ",
-      "market": "プライム",
-      "sector": "非鉄金属",
-      "sizeCategory": "",
-      "price": 542.0,
-      "dividend": 36.0,
-      "yieldPct": 6.64,
-      "forwardDividend": 48.0,
-      "dividendBasis": "実績(TTM)",
-      "exMonths": [
-        3,
-        9
-      ],
-      "marketCap": 13532255232,
-      "specialDividendSuspected": false,
-      "priceDate": "2026-12-08",
-      "businessSummary": "Ahresty Corporation manufactures and sells die casting products for automobiles in Japan, the United States, Mexico, the rest of North America, China, the rest of Asia, and internationally. It operates through Die Casting Business: Japan; Die Casting Business: North America; Die Casting Business: Asia; Aluminum Business; and Proprietary Products Business segments. The company offers engine blocks and transmission cases; aluminum die cast products for vehicle body and suspension components; die-casting dies; metal mold casting products; mold cooling components and other related products; aluminum alloy ingots; free access floor panels; raised flooring systems for clean room, computer room, and air conditioning applications under the MOVAFLOR name; and peripheral equipment for die cast machines. It also provides capacitor and boost convertor cases for electric vehicles and fuel cell vehicles. The company was formerly known as Fuso Light Alloys Co., Ltd. and changed its name to Ahresty Corporation in 1988. Ahresty Corporation was founded in 1938 and is headquartered in Tokyo, Japan.",
-      "website": "https://www.ahresty.co.jp",
-      "employees": 5190,
-      "headquarters": "Tokyo",
-      "news": [
-        {
-          "title": "アーレスティ[5852]：2026年度第2四半期決算説明会 動画および書き起こし記事公開のお知らせ 2026年11月17日(適時開示) ：日経会社情報DIGITAL",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdEtWeUVWemZKZGtzajNCUm5mb2JrS3NBQTBhdmd0Zm1nREhmRGp3UXd2REhIT3Z5STFDdFBzUnByQWdSa3JPMXl0dzRCVHh2ZnpPR1BBeUxRelhWTlRrUGFDVUtqSHpUMmc?oc=5",
-          "source": "日本経済新聞",
-          "publishedAt": "2026-11-17"
         },
         {
-          "title": "アーレスティ、今期経常を一転赤字に下方修正",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HSFY2N01LaDN2LS1jdElONE5EbzZvb3o1Z3NhX0pOcG13VGFFUkpIRlBRclRFUllpbERzLTIweEo3LVN1d29hUEJJbDZMRWs4VWc?oc=5",
-          "source": "株探",
-          "publishedAt": "2026-09-29"
-        },
-        {
-          "title": "アーレスティ（5852）、アルミ地金価格高騰の影響で上期減益 主力ダイカスト事業の収益改善を進め通期営業黒字を目指す",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OWUk2ZDdPV18zQVlSUGVJVXRHTTB2V0V6Rk1LV3FlWjN3b0ZaLU5CQ2VscWdJV01DZVBpWU9QNjRwUklDUlFIbmIxaDV2aXlQQ2c?oc=5",
+          "title": "ギークス（7060）、通期営業利益が上方修正を超え、前期比76.7％増と大幅拡大 国内IT人材事業がグループ全体を牽引",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1leUM0c1hUMjlUa2lrTFhPbDM1dTRxdHNEWGtWU1FJM0VBNmZEaFBOX0RYMXVNV3FZY3EyRElzODJVQ0NEM1NMUUNEelBCT3F2ZFE?oc=5",
           "source": "ログミーFinance",
-          "publishedAt": "2026-11-17"
+          "publishedAt": "2026-05-25"
         }
       ]
     },
     {
-      "rank": 30,
+      "rank": 25,
       "code": "6209",
       "name": "リケンＮＰＲ",
       "market": "プライム",
@@ -1321,7 +1104,7 @@
         3,
         9
       ],
-      "marketCap": 97126498304,
+      "marketCap": 97800052736,
       "specialDividendSuspected": false,
       "priceDate": "2026-12-08",
       "businessSummary": "NPR-Riken Corporation, together with its subsidiaries, manufactures and sells automobile engine parts, marine engine parts, and other products in Japan and internationally. The company operates through the Automotive and Industrial Machinery Parts Business, Piping and Construction Equipment Business, Thermal Engineering Business, and Other segments. It offers piston rings for automobiles, construction machinery, marine engines, and power generation; evaluation and simulation analysis services, piston ring museum; marine and industrial components and parts, seal rings for industrial equipment; resin seal rings, resin gears; precision machined components, such as turbo changer seal rings, valve lifters, aluminum vanes, cylinder liners; sintered components, including valve seat inserts, powder metal assembled camshafts, material to strengthen bearing; cast iron components comprising suspension and steering, cast iron camshafts; piping products; thermal engineering, consists heating element PYROMAX, industrial furnaces, heater units; EMC, electromagnetic anechoic chambers; metal injection molding components; surface treatment technologies, DLC and TiN coating; electric unit products; engineered plastic products; electromagnetic noise countermeasure products; NiFreeT, a titanium-tantalum alloy products; medical and disaster emergency products, such as disaster emergency medical, dental implant, radiology medical devices, and other products; and recreation vehicles products. NPR-Riken Corporation was incorporated in 2023 and is headquartered in Chiyoda, Japan. NPR-Riken Corporation operates as a subsidiary of Npr-Riken Corporation.",
@@ -1336,16 +1119,234 @@
           "publishedAt": "2026-05-15"
         },
         {
-          "title": "リケンNPR（6209）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTEN5aHpmZTU5b1J5SVpXeEpDYWJfM3dDNldnanktXy1xYW5lc0thaVBzSW45YUUteGE5VHlRYkZuRVVad3JYdmR2OXFwNjRaMmxuV0xGMUpOeU1ZUWc?oc=5",
-          "source": "LIMO | くらしとお金の経済メディア",
-          "publishedAt": "2026-12-05"
-        },
-        {
           "title": "リケンＮＰＲ、上期経常が28％減益で着地・7-9月期も20％減益",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WTm91RmRQMWs3UlhWNDU4NVctY3NUWTE2eVFYWEpKam5LNTB6MzJhYWt5Q3l4bTRBQU1WUFd6b2ROWFNwNDRZZGp5Z2RtTm80OHc?oc=5",
           "source": "株探",
           "publishedAt": "2026-11-13"
+        },
+        {
+          "title": "リケンNPR（6209）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiTEN5aHpmZTU5b1J5SVpXeEpDYWJfM3dDNldnanktXy1xYW5lc0thaVBzSW45YUUteGE5VHlRYkZuRVVad3JYdmR2OXFwNjRaMmxuV0xGMUpOeU1ZUWc?oc=5",
+          "source": "LIMO | くらしとお金の経済メディア",
+          "publishedAt": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "code": "3489",
+      "name": "フェイスネットワーク",
+      "market": "スタンダード",
+      "sector": "不動産業",
+      "sizeCategory": "",
+      "price": 644.0,
+      "dividend": 42.5,
+      "yieldPct": 6.6,
+      "forwardDividend": 45.0,
+      "dividendBasis": "実績(TTM)",
+      "exMonths": [
+        3
+      ],
+      "marketCap": 18727456768,
+      "specialDividendSuspected": false,
+      "priceDate": "2026-12-08",
+      "businessSummary": "FaithNetwork Co.,Ltd engages in the real estate investment and construction activities in Japan. It operates through Real Estate Investment Support Business and Real Estate Management segments. The company develops and sells newly built condominiums; renovation of old buildings; and manages and operates real estate activities. It also offers office architect services. FaithNetwork Co.,Ltd was incorporated in 2001 and is headquartered in Tokyo, Japan.",
+      "website": "https://www.faithnetwork.jp",
+      "employees": 239,
+      "headquarters": "Tokyo",
+      "news": [
+        {
+          "title": "フェイスネットワーク[3489]：2026年３月期決算短信〔日本基準〕(連結) 2026年5月15日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FZGljUWx5ano4RWFuQkJIUnVBeVc1V1NfQmxDUmEzTlE0d0tRSGRoa1BQeVk3RjlPQVNIakIwVXN0M25JczNWZnJ0Q0VDSFFNb0ptTUlpMjJRM1ktU2ItdkRya2gxeTZOWnc?oc=5",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-05-15"
+        },
+        {
+          "title": "(株)フェイスネットワーク【3489】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QZU5faE5WaWZEWUVITW5LaEs4WXNMSVBPUFpiMVE2aFM0TmtjRFpzRmxCT0ZGOG8wNTVGdmpLa3FKRjRYXzA1WEZLdlRnN01MbEpjQzBQTWxYVzZpV3oxQ2FCdXkzcVZGUnB0WWRyWFNSMU5IRWc?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "title": "フェイスネットワーク---1Qは2ケタ増収・黒字転換、不動産投資支援と不動産マネジメントがいずれも増益に",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13M0txbVNfeFlXZTd1VVNseDM1Y2hmYXJYNTJLRnpHMHpOVndrbGlTOGtQc2ZnbUNVRzFlTkF4UkZFa2hwRUlEMzlFU2kweTJfbWZQQk1sRDA3elFOajN3SQ?oc=5",
+          "source": "株探",
+          "publishedAt": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "code": "6047",
+      "name": "Ｇｕｎｏｓｙ",
+      "market": "プライム",
+      "sector": "サービス業",
+      "sizeCategory": "TOPIX Small 2",
+      "price": 280.0,
+      "dividend": 18.3,
+      "yieldPct": 6.54,
+      "forwardDividend": 13.0,
+      "dividendBasis": "実績(TTM)",
+      "exMonths": [
+        5
+      ],
+      "marketCap": 5794949632,
+      "specialDividendSuspected": false,
+      "priceDate": "2026-12-08",
+      "businessSummary": "Gunosy Inc. engages in the operation of news and information applications in Japan. The Media Business segment includes Gunosy, a mobile application that provides information curation service; au Service Today, an all-in-one application that provides news, weather, transit information, fortune-telling, etc.; and operates domestic and international Game8 media businesses. The G Holdings Business segment involves publishing social games, such as anime and manga. The New Businesses segment offers IR Hub, a timely disclosure support service for information disclosure; operates store and commerce business, such as S8 Shops, a service for building and managing external payment websites; and Game8 Store, an e-commerce service within Game8 that enables the sale of in-game items and game download keys. The company also offers News Lite, a news and information application available; and YOU IN, a wellness application. It is also involved in growth investment; investment business and consulting; and media, advertising, and entertainment businesses. Gunosy Inc. was incorporated in 2012 and is headquartered in Shibuya, Japan.",
+      "website": "https://gunosy.co.jp",
+      "employees": 205,
+      "headquarters": "Shibuya",
+      "news": [
+        {
+          "title": "Ｇｕｎｏｓｙ[6047]：2027年5月期 第1四半期決算説明資料 2026年10月14日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PZGJGUVN0OHZPXzduOWo4NjdPRnhMbEtlSjEweDlmQk5rZEtQVE40T3E3czY2a3VLOHNTbk1PMEtiTDJLeUZjTWZQMV9hcFozSWd1S01XMmdHN2FZSGpqWnMxZU9NYktwX1E?oc=5",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-10-14"
+        },
+        {
+          "title": "Ｇｕｎｏｓｙ、今期経常は8000万～2億8000万円へ",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83ZHpFX3hFVzdZM3dkSzNsd3A5Z05MYXA5WFRUTkszQ0VQa0NFWXdwT2ZZMENtVnB4OVhpZTRWak53OGNmSFZWekR6ZDF6R19ZWVE?oc=5",
+          "source": "株探",
+          "publishedAt": "2026-07-15"
+        },
+        {
+          "title": "Ｇｕｎｏｓｙ[6047]：2026年5月期 決算説明資料 2026年7月15日(適時開示) ：日経会社情報DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RLUNkZ0hieDloRFg3WnNFb1p5dDVTSXdlQzZzek4tRDFIbnBOdFFoMS1DMC11emhoa1NjMFFvejQ3Mm1xeGl2cXMzTEdnbVFRa1l0Qkd3czZXMkR1N2loak1EYVdvcGRzWHc?oc=5",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-07-15"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "code": "3284",
+      "name": "フージャースホールディングス",
+      "market": "プライム",
+      "sector": "不動産業",
+      "sizeCategory": "TOPIX Small 2",
+      "price": 1132.0,
+      "dividend": 74.0,
+      "yieldPct": 6.54,
+      "forwardDividend": 76.0,
+      "dividendBasis": "実績(TTM)",
+      "exMonths": [
+        3,
+        9
+      ],
+      "marketCap": 46464290816,
+      "specialDividendSuspected": false,
+      "priceDate": "2026-12-08",
+      "businessSummary": "Hoosiers Holdings Co., Ltd., a holding company, engages in housing-related businesses in Japan. The company is involved in sale of newly built condominium and detached house; participating in urban redevelopment projects; real estate investment and rental business; and renovation apartment sales business; private REIT and private fund management and consulting business. It also engages in apartment management; building management; insurance agency; interior sales and renovation; hotel management; and PPP and PFI business planning and management business. Hoosiers Holdings Co., Ltd. was incorporated in 2013 and is headquartered in Tokyo, Japan.",
+      "website": "https://www.hoosiers.co.jp",
+      "employees": 924,
+      "headquarters": "Tokyo",
+      "news": [
+        {
+          "title": "フージャース",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13ME5zNzFDbzZ4RWNxblQ2cG43UUFURTRkd3lfLUkzZzJrX2dOUFc3NmJjRzY2MVpIS3J0VUpUbFVCVjN5Q3Zwdjl5NHo1UTgxNEYzZ3liN1FBeUhDdWFsdHdsMWtkZ3VLdmc?oc=5",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-05-13"
+        },
+        {
+          "title": "(株)フージャースホールディングス【3284】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5ZzBiRFQyY2JqRFNNY2RtT1BuV3hlRGV1a3lrMnBwU0czLU1KcW1mR09CMHA3T1RtUDJTSGhfdEpRblRZckJXdWJRVWhyU0RxcmQ1eGdjNFpXUWVHQTlwcnV4Q3ZHN0JRR2hCbWNtNGtmNWNXLWc?oc=5",
+          "source": "Yahoo!ファイナンス",
+          "publishedAt": "2026-11-26"
+        },
+        {
+          "title": "フージャース、4-12月期(3Q累計)経常が赤字転落で着地・10-12月期も赤字転落",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uVkZwMUpxcGlBdW9jR2RmVzBZakF2UDRhUEMzUFp5WjdBc05ncFR5ODBrRGdsVlRYc1VOU0ZfYkxuNjlBUEJDY0xucWhudTN5UUE?oc=5",
+          "source": "株探",
+          "publishedAt": "2026-02-13"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "code": "8616",
+      "name": "東海東京フィナンシャル・ホールディングス",
+      "market": "プライム",
+      "sector": "証券、商品先物取引業",
+      "sizeCategory": "TOPIX Small 1",
+      "price": 699.0,
+      "dividend": 45.0,
+      "yieldPct": 6.44,
+      "forwardDividend": 45.0,
+      "dividendBasis": "実績(TTM)",
+      "exMonths": [
+        3,
+        9
+      ],
+      "marketCap": 179272564736,
+      "specialDividendSuspected": false,
+      "priceDate": "2026-12-08",
+      "businessSummary": "Tokai Tokyo Financial Holdings, Inc. operates as a securities company in Japan. The company offers foreign and domestic equities; foreign, municipal, and structured bonds; derivatives; investment trust services; forex; and investment banking services, such as IPOs, public stock offerings, secondary sales, and mergers and acquisitions. It is also involved in the financial instruments business; research on economic conditions and corporate performance; creation and management of funds, and self-financed and fund investments; consulting on handling of testamentary trusts and inheritance property; asset management; education and training; provision of transfer agency, merchandising, printing, real estate rental management, and insurance agency services; and outsourced back-office operations. In addition, the company offers information, investment and securities management, advisory, and agency services. The company was formerly known as Tokai Tokyo Securities Co., Ltd. and changed its name to Tokai Tokyo Financial Holdings, Inc. in April 2009. Tokai Tokyo Financial Holdings, Inc. was incorporated in 1929 and is headquartered in Tokyo, Japan.",
+      "website": "https://www.tokaitokyo-fh.jp",
+      "employees": 2528,
+      "headquarters": "Tokyo",
+      "news": [
+        {
+          "title": "【東海東京フィナンシャル・ホールディングス FY2026 Q2 決算説明会】経常利益136.4億円で増益、ROE10.3%に上昇も計画には遅れ－預かり資産14.9兆円でKGI5項目前倒し達成",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqY05jamxWUWVjSV8yMGpLcjNGRk43LVJZVjU2Z0lZZ3JycVdLOEFBcnVPTS1lZmRmUWFmT251eWVnUFY4ZjY2TThtWVg2UTJTVzEwUFVPUG0taUxBZ0lZ?oc=5",
+          "source": "BigGo ファイナンス",
+          "publishedAt": "2026-11-20"
+        },
+        {
+          "title": "東海東京、4-6月期(1Q)経常は13倍増益で着地",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xU1NwOE9KU0Nnc1d0RTFrOThhWTJxcmhEWk1talY2Z2FFbWNaRjBpZm00MUNGUU5ZT1ZiRXFyN3NoeGwwQ2RkdzZ0b0Mxa1BhYkE?oc=5",
+          "source": "株探",
+          "publishedAt": "2026-07-31"
+        },
+        {
+          "title": "東海東京フィナンシャル・ホールディングス 2026年9月中間決算【会見全文】：記者会見録",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85Q2NTTnpvZXZ0aF96RWJpcEZ5MERibU9NYmNsbEs2NUNVQ2tLbmdvZnZNNDRUOWFJMG4wYnFoSXdOY1dQeWJDYi1TVnJ3aTl6dzNRdGtsTlY2b3l2UjVn?oc=5",
+          "source": "中日BIZナビ",
+          "publishedAt": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "code": "2379",
+      "name": "ディップ",
+      "market": "プライム",
+      "sector": "サービス業",
+      "sizeCategory": "TOPIX Small 1",
+      "price": 1490.0,
+      "dividend": 96.0,
+      "yieldPct": 6.44,
+      "forwardDividend": 96.0,
+      "dividendBasis": "実績(TTM)",
+      "exMonths": [
+        2,
+        8
+      ],
+      "marketCap": 77370892288,
+      "specialDividendSuspected": false,
+      "priceDate": "2026-12-08",
+      "businessSummary": "DIP Corporation engages in the human resources service business in Japan and the United States. The company offers dip AI, a dialogue-based part-time job search service; Baitoru talk, a communication app for store managers and part-time employees; Baitoru, a portal website for part time employees; Spot Baitoru, a job matching service that connects people who want to work in their spare time with establishments looking for workers; Baitoru NEXT, a job information website for those who are looking to work as regular or contract employees; Baitoru PRO, a job information site for specialized jobs; Hatarako net, a portal website connecting companies with those seeking regular, dispatched or part-time employment; Nurse de Hatarako, a job agency website for nurses; and Kaigo de Hatarako, a job agency website for care worker. It also provides Interview KOBOT, which handles accepting applications, and setting interview dates and times on behalf of the hiring manager; Personnel Administration KOBOT, a digital labor force that automates routine task; Corporate Recruiting Page KOBOT, a staff recruitment page for each client; HR KOBOT for Application Support; HR KOBOT which provides application support; Patronage KOBOT, a digital membership card service to attract regular customers with LINE Mini Apps; MEO KOBOT, a service to rank higher in map searches and boost customer acquisition; Baitoru magazine, an information platform that for finding part-time jobs and changing careers; Hatarako magazine, an information source for finding new working styles; AINOW, an AI-specialized media; dip Research Institute; and dip people. DIP Corporation was incorporated in 1997 and is headquartered in Tokyo, Japan.",
+      "website": "https://www.dip-net.co.jp",
+      "employees": 2981,
+      "headquarters": "Tokyo",
+      "news": [
+        {
+          "title": "決算:ディップの最終損益下ぶれ 27年2月期、最大27億円の赤字に",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hUHFWNFpmU1VvN1ZvSzM5Vng0dEVob1ZLcHlkSjZfR1JnZ2lCTTVhQUlocjZMaVBES1hGd1B2bGlhUl9kbUFtQzZ3NzVUZEpzcHRCVVY0UzZpM05lRUp6cjhIVnlLTWJnckREag?oc=5",
+          "source": "日本経済新聞",
+          "publishedAt": "2026-10-13"
+        },
+        {
+          "title": "【HRog決算解説】ディップ株式会社の2027年2月期第1四半期決算から見える人材業界の最新トレンドは？",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1rb25kNXBoZk5vcEpFYVJMZ2lGaU5IYmxlbUhVMlozd3lLRElsWFlIdHBvWWFZNDdoSzdzRVF2bG8?oc=5",
+          "source": "HRog",
+          "publishedAt": "2026-07-28"
+        },
+        {
+          "title": "ディップ、今期最終を27億円の赤字～7億円の黒字に下方修正",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CNFJzU1B3cTRPQkl1TVNocW5HQWxpZXh5dk1FOXVsd0phTmFxdmhuaGp0eDJESERXdS00Rl9HOUNETEpXdzA1VktSSmhZQjJ4eGc?oc=5",
+          "source": "株探",
+          "publishedAt": "2026-10-13"
         }
       ]
     }
